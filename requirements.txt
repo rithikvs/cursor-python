@@ -1,0 +1,4 @@
+opencv-python
+mediapipe==0.9.1.0
+pyautogui
+numpy
